@@ -26,8 +26,8 @@ NowiVault is not yet available in any store as it is currently being uploaded, b
 # APK Security Scan V1.4.23-Castlevania
 https://www.virustotal.com/gui/file/9ae5c24e66019ecc6a4af3c8ffc5fc4a9fb2e02d87c34adce4acac584a593253?nocache=1
 
-# APK Scan (MobSF) V1.3.21-Nikola_Tesla
-- security note (57/100)
+# APK Scan (MobSF) V1.4.23-Castlevania
+- security note (66/100)
 - Trackers Detection (0/432)
 
 
